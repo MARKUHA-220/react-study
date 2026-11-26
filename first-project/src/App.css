@@ -7,3 +7,12 @@
 body {
   background: rgb(25, 29, 35);
 }
+
+button {
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  width: fit-content;
+  padding: 10px;
+  margin: 10px;
+}
