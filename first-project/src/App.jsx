@@ -1,66 +1,26 @@
-// import Header from './componets/Header/Header'
-// import Hero from './componets/Hero/Hero'
-// import BookCard from './componets/BookCard/BookCard'
-// import About from './componets/About/About'
-// import Footer from './componets/Footer/Footer'
-
-// import { use } from "react";
-
-// import CharacterCard from './componets/CharacterCard/CharacterCard'
-
-// import FACT from '/assets/FACT.png'
-// import FACT2 from '/assets/FACT2.png'
-// import FACT3 from '/assets/FACT3.png'
-// import FACT4 from '/assets/FACT4.png'
-
-import "./App.css";
 import { useState } from "react"
+import "./App.css";
+import CompCard from './componets/CompCard/CompCard'
 
-// function App() {
-//   const [count, setCount] = useState(0);
-//   return (
-//     <>
-//       <h1 onClick={()=>setCount(()=>('Labas'))}>Value: {count}</h1>
-//     </>
-//   );
-// }
-// export default App;
-
-// function Example() {
-//   const [count, setCount] = useState(0);
-//   return (
-//     <div>
-//       <p>You clicked {count} times</p>
-//       <button onClick={() => setCount(count + 1)}>
-//         Click me
-//       </button>
-//       <button onClick={() => setCount(count - 1)}>
-//         Do not click me
-//       </button>
-//     </div>
-//   );
-// }
-// export default Example;
 
 function App() {
+  const [comp, setComp] = useState({
+    name: "MSI Cyborg A17",
+    params: "CPU: AMD Ryzen 7 7840HS, GPU: AMD Radeon RX 7800S, RAM: 16GB DDR5, Storage: 1TB SSD, Display: 17.3-inch QHD+ 165Hz, Battery: 99.9Wh, OS: Windows 11 PRO Linux killer",
+    description: "The MSI Cyborg A17 is a high-performance gaming laptop designed for gamers and content creators. It features the latest AMD Ryzen 7 7840HS processor and AMD Radeon RX 7800S graphics card, providing exceptional performance for gaming and multitasking. With 16GB of DDR5 RAM and a 1TB SSD, it offers fast storage and smooth performance. The 17.3-inch QHD+ display with a 165Hz refresh rate ensures stunning visuals and fluid gameplay. Additionally, the laptop is equipped with a large 99.9Wh battery, allowing for extended usage without frequent charging. Running on Windows 11 PRO, the MSI Cyborg A17 is a powerful and versatile machine for both work and play.",
+    price: 1999,
+    status: true,
+    img: "https://www.kilobaitas.lt//ImageHandler.ashx?ImageUrl=ItemImages%2fLocal%2f1222627%2fElko_1450407_976732.jpg"
+  })
 
-  const [day, setDay] = useState(false);
-  const [count, setCount] = useState(0)
-  function checkDayStatus() {
-    setDay(!day);
-
-  };
-  function counting() {
-    setCount(count => count + 1)
-    setCount(count => count + 1)
-    setCount(count => count + 1)
-  };
-
+  function statusChange() {
+    console.log("test");
+    setComp({ ...comp, status: !comp.status });
+  }
+  
   return (
     <>
-      <h1 style={{ color: day ? 'green' : 'red' }}>My day: {day == true ? 'Good day': 'Bad day'}</h1>
-      <p onClick={() => counting}>Count: {count}</p>
-      <button onClick={checkDayStatus}>Set day to {day == true ? 'Good' : 'Bad'}</button>
+      <CompCard card={comp} statusChange={statusChange} />
     </>
   );
 }
