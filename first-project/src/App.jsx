@@ -4,9 +4,9 @@ import CompCard from './componets/CompCard/CompCard';
 
 function App() {
   const [delet, setDelet] = useState(
-    setDelet(delet =>
-      delet.filter(delet => delet.id !== id)
-    )
+    // setDelet(delet =>
+    //   delet.filter(delet => delet.id !== id)
+    // )
   );
   const [comp, setComp] = useState(
   {
@@ -54,7 +54,9 @@ function App() {
   function statusChange(id) {
     setComp(comp => comp.map(comp => comp.id === id ? ({ ...comp, quantity: comp.quantity > 1 ? comp.quantity - 1 : comp.quantity, status: comp.quantity - 1 <= 0 ? false : true }) : comp));
   }
-
+  function delet(id) {
+    setComp(comp => comp.filter(comp => comp.id !== id));
+  }
   return (
     <>
       {comp.map(comp => (
