@@ -1,9 +1,13 @@
 import './Header.css'
+import logo from '/assets/icon.png'
 
-const Header = (props) => {
+function Header() {
     return (
         <header className="Header">
-            <h1>{props.title}</h1>
+            <img src={logo} alt="Logo" className="Logo"/>
+            <h1>GAMESHOP</h1>
+            <button>Žaidimų parduotuvė</button>
+            <button>LT/EUR</button>
         </header>
     )
 }
