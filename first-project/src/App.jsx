@@ -5,14 +5,14 @@ import { useState } from 'react'
 import './App.css'
 
 function App() {
-  
+  const [characterList, setCharacterList] = useState(characters)
   return (
     <div className="App">
       <Header title="Character Catalog" />
       <div className="CharacterList">
-        {characters.map((character, index) => (
+        {characterList.map((character) => (
           <CharacterCard
-            key={index.id}
+            key={character.id}
             name={character.name}
             age={character.age}
             job={character.job}
