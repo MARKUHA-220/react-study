@@ -2,6 +2,7 @@ import './ProductCard.css'
 
 function ProductCard(props) {
     const { product } = props
+
     return (
         <div className="ProductCard">
             <img src={product.image} alt={product.name} className="ProductImage"/>
@@ -14,10 +15,6 @@ function ProductCard(props) {
                 <p className="Quantity">
                     Liko: {product.quantity}
                 </p>
-
-                {product.quantity == 0 && (
-                    <h3 className="SoldOutLabel">Išparduota</h3>
-                )}
 
                 <div className="ProductButtons">
                     <button className="BuyButton" onClick={() => props.buyProduct(product.id)} disabled={product.quantity === 0}>

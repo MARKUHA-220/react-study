@@ -104,6 +104,7 @@ function App() {
     <div className="App">
       <Header />
       <main>
+        <h1>Game Store</h1>
         <div className="Summary">
           <h3>Products in catalog: {totalProducts}</h3>
           <h3>Available products: {availableProducts}</h3>
