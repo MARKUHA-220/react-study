@@ -15,7 +15,6 @@ import Disco from '/assets/Disco.png'
 import WH40k from '/assets/WH40k.png'
 import Nazi from '/assets/Nazi.png'
 import FH from '/assets/FH.png'
-import Retro from '/assets/Retro.png'
 import './App.css'
 
 function App() {
