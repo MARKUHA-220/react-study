@@ -36,7 +36,7 @@ function App() {
     {
       id: 3,
       name: "Factorio",
-      price: 32,
+      price: 32.00,
       quantity: 8,
       image: Factorio
     },
@@ -64,7 +64,7 @@ function App() {
     {
       id: 7,
       name: "Terraria",
-      price: 32,
+      price: 32.00,
       quantity: 4,
       image: Terraria
     },
