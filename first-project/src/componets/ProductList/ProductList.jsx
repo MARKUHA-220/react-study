@@ -9,13 +9,17 @@ function ProductList(props) {
     return (
         <div className="ProductList">
             {props.products.map(product => (
-                <ProductCard
+                <div
+                    className={product.quantity == 0 ? "ProductListFilter" : ""}
                     key={product.id}
-                    product={product}
-                    buyProduct={props.buyProduct}
-                    restockProduct={props.restockProduct}
-                    removeProduct={props.removeProduct}
-                />
+                >
+                    <ProductCard
+                        product={product}
+                        buyProduct={props.buyProduct}
+                        restockProduct={props.restockProduct}
+                        removeProduct={props.removeProduct}
+                    />
+                </div>
             ))}
         </div>
     )

@@ -9,6 +9,13 @@ import FNW from '/assets/FNW.png'
 import Stellaris from '/assets/Stell.png'
 import Terraria from '/assets/Terr.png'
 import Kenshi from '/assets/Ken.png'
+import Baro from '/assets/Baro.png'
+import Gmod from '/assets/Gmod.png'
+import Disco from '/assets/Disco.png'
+import WH40k from '/assets/WH40k.png'
+import Nazi from '/assets/Nazi.png'
+import FH from '/assets/FH.png'
+import Retro from '/assets/Retro.png'
 import './App.css'
 
 function App() {
@@ -16,29 +23,29 @@ function App() {
     {
       id: 1,
       name: "RimWorld",
-      price: 25,
+      price: 31.99,
       quantity: 5,
       image: Rim
     },
     {
       id: 2,
       name: "Deus Ex",
-      price: 19.99,
+      price: 6.99,
       quantity: 0,
       image: DeusEx
     },
     {
       id: 3,
       name: "Factorio",
-      price: 9.99,
+      price: 32,
       quantity: 8,
       image: Factorio
     },
     {
       id: 4,
       name: "Kerbal Space Program",
-      price: 39.99,
-      quantity: 3,
+      price: 36.99,
+      quantity: 8,
       image: KSP
     },
     {
@@ -51,23 +58,65 @@ function App() {
     {
       id: 6,
       name: "Stellaris",
-      price: 9.99,
-      quantity: 2,
+      price: 49.99,
+      quantity: 12,
       image: Stellaris
     },
     {
       id: 7,
       name: "Terraria",
-      price: 9.99,
-      quantity: 2,
+      price: 32,
+      quantity: 4,
       image: Terraria
     },
     {
       id: 8,
       name: "Kenshi",
-      price: 9.99,
-      quantity: 2,
+      price: 26.99,
+      quantity: 10,
       image: Kenshi
+    },
+    {
+      id: 9,
+      name: "Barotrauma",
+      price: 34.99,
+      quantity: 0,
+      image: Baro
+    },
+    {
+      id: 10,
+      name: "Garry's Mod",
+      price: 9.99,
+      quantity: 15,
+      image: Gmod
+    },
+    {
+      id: 11,
+      name: "Disco Elysium",
+      price: 37.99,
+      quantity: 0,
+      image: Disco
+    },
+    {
+      id: 11,
+      name: "Warhammer 40,000: Boltgun",
+      price: 21.99,
+      quantity: 1,
+      image: WH40k
+    },
+    {
+      id: 11,
+      name: "Wolfenstein: The New Order",
+      price: 19.99,
+      quantity: 0,
+      image: Nazi
+    },
+    {
+      id: 11,
+      name: "Fear & Hunger",
+      price: 6.59,
+      quantity: 6,
+      image: FH
     }
   ])
 
@@ -104,7 +153,17 @@ function App() {
     <div className="App">
       <Header />
       <main>
-        <h1>Game Store</h1>
+        <div className="retroimg">
+          {/* <img src="/assets/Retro.png" alt="Retro" className="Retro" /> */}
+          <div className="Worl">
+            <div className="Worldimg">
+              <h1>Game ON</h1>
+            </div>
+            <h1>Kitas Tavo nuotykis</h1>
+            <h2>Atrask. Žasisk. Kartok</h2>
+          </div>
+        </div>
+        <h2>Žaidimu katalogas</h2>
         <div className="Summary">
           <h3>Products in catalog: {totalProducts}</h3>
           <h3>Available products: {availableProducts}</h3>

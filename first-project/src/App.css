@@ -3,19 +3,58 @@
   background-color: #5700B5;
 }
 
-h1 {
-  display: flex;
-  align-items: left;
-  color: white;
-  margin-top: 30px;
-  margin-left: 30px;
-}
-
 .Summary {
   display: flex;
   align-items: left;
   margin-left: 30px;
   color: white;
+}
+
+.Worldimg {
+  display: flex;
+  margin-top: 30px;
+  margin-left: 30px;
+  background-color: #FFF200;
+  width: 290px;
+  height: 100px;
+  clip-path: polygon(10% 0%, 100% 0%, 90% 100%, 0% 100%);
+}
+
+.Worldimg h1{
+  color: #2b0754;
+  padding: 0 5px 5px;
+  margin-left: 5%;
+  font-weight: bold;
+  font-style: italic;
+}
+
+h1{
+  display: flex;
+  align-items: left;
+  color: white;
+  margin-top: 30px;
+  margin-left: 30px;
+  font-weight: bolder;
+}
+
+h2 {
+  display: flex;
+  align-items: left;
+  color: white;
+  font-size: 40px;
+  margin-top: 30px;
+  margin-left: 30px;
+  font-weight: bolder;
+}
+
+.retroimg{
+  background-image: url("/assets/Retro.png");
+  background-size: cover;
+  height: 500px;
+}
+
+.Worl{
+  padding: 65px 25px 0;
 }
 
 h3 {

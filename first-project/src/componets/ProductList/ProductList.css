@@ -6,6 +6,10 @@
     padding: 30px;
 }
 
+.ProductListFilter {
+    filter: grayscale(70%);
+}
+
 .EmptyCatalog {
     color: white;
     text-align: center;
