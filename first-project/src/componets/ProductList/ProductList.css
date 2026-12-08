@@ -2,12 +2,12 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 55px;
+    gap: 6px;
     padding: 30px;
 }
 
-.ProductListFilter {
-    filter: grayscale(70%);
+.ProductListFilter .ProductCard{
+    background-color: #511038;
 }
 
 .EmptyCatalog {
