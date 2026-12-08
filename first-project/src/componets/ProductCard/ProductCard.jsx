@@ -9,7 +9,7 @@ function ProductCard(props) {
             <div className={`ProductInfo ${product.quantity == 0 ? 'Sold' : ''}`}>
                 <h2>{product.name}</h2>
                 <p className="Price">
-                    Kaina: {product.price} €
+                    {product.price} €
                 </p>
 
                 <p className="Quantity">
