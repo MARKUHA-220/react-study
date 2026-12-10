@@ -1,0 +1,15 @@
+.Summary {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.Summary p {
+    font-size: 18px;
+}
+
+.Summary strong {
+    color: #e8c878;
+}

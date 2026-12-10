@@ -1,62 +1,71 @@
-.App {
-  min-height: 100vh;
-  background-color: #5700B5;
+* {
+  box-sizing: border-box;
 }
 
-.Summary {
-  display: flex;
-  align-items: left;
-  margin-left: 30px;
+body {
+  margin: 0;
+  background: #10251c;
+  font-family: Arial, sans-serif;
   color: white;
 }
 
-.Worldimg {
-  display: flex;
-  margin-top: 30px;
-  margin-left: 30px;
-  background-color: #FFF200;
-  width: 290px;
-  height: 100px;
-  clip-path: polygon(10% 0%, 100% 0%, 90% 100%, 0% 100%);
+.App {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  text-align: center;
 }
 
-.Worldimg h1{
-  color: #2b0754;
-  padding: 0 5px 5px;
-  margin-left: 5%;
-  font-weight: bold;
+.App .head{
+  display: flex;
+  justify-content: center;
+  gap: 50%;
+  background-color: #071a12;
+}
+
+.App .textimg{
+  position: relative;
+  right: 26%;
+}
+
+.App .textimg h1{
+  font-size: 38px;
+  color: #e8c878;
+}
+
+.App .textimg h2 {
+  color: white;
   font-style: italic;
 }
 
-h1{
+.log{
   display: flex;
-  align-items: left;
-  color: white;
+  justify-items: center;
+  position: relative;
+  gap: 26.9%;
+  padding: 15px;
+  background: #1b382b;
+  border-radius: 10px;
+  
+}
+
+.CompleteMessage {
+  color: #e8c878;
   margin-top: 30px;
-  margin-left: 30px;
-  font-weight: bolder;
 }
 
-h2 {
-  display: flex;
-  align-items: left;
+.ResetButton {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  background: #a52e32;
   color: white;
-  font-size: 40px;
-  margin-top: 30px;
-  margin-left: 30px;
-  font-weight: bolder;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
 }
 
-.retroimg{
-  background-image: url("/assets/Retro.png");
-  background-size: cover;
-  height: 500px;
-}
-
-.Worl{
-  padding: 65px 25px 0;
-}
-
-h3 {
-  margin-right: 20px;
+.ResetButton:hover {
+  background: #c74448;
+  transform: scale(1.05);
 }
