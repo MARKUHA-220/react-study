@@ -4,7 +4,7 @@
 
 body {
   margin: 0;
-  background: #10251c;
+  background: #251010;
   font-family: Arial, sans-serif;
   color: white;
 }
@@ -12,7 +12,6 @@ body {
 .App {
   max-width: 1500px;
   margin: 0 auto;
-  padding: 30px 20px;
   text-align: center;
 }
 
@@ -20,21 +19,35 @@ body {
   display: flex;
   justify-content: center;
   gap: 50%;
-  background-color: #071a12;
+  background-color: #1a0707;
+  width: 100%;
+  height: 50px;
+}
+
+.App .head h2{
+  padding-top: 12px;
+}
+
+.App .head p{
+  padding-top: 15px;
+  color: #e8c878;
+  font-style: italic;
 }
 
 .App .textimg{
   position: relative;
-  right: 26%;
+  right: 8.5rem;
+  margin-top: 5%;
+  margin-bottom: 5%;
 }
 
 .App .textimg h1{
   font-size: 38px;
-  color: #e8c878;
+  color: #e7d7ac;
 }
 
 .App .textimg h2 {
-  color: white;
+  color: #e7d7ac;
   font-style: italic;
 }
 
@@ -44,7 +57,7 @@ body {
   position: relative;
   gap: 26.9%;
   padding: 15px;
-  background: #1b382b;
+  background: #381b1b;
   border-radius: 10px;
   
 }
@@ -58,7 +71,7 @@ body {
   padding: 12px 25px;
   border: none;
   border-radius: 6px;
-  background: #a52e32;
+  background: #e8c878;
   color: white;
   font-size: 16px;
   cursor: pointer;
